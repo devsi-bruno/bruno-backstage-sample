@@ -1,0 +1,9 @@
+apiVersion: usebruno.com/v1alpha1
+kind: Bruno
+metadata:
+  name: bruno-collection
+  title: jujuu
+spec:
+  type: collection
+  url: https://github.com/devsi-bruno/bruno-backstage-sample/tree/main/collections/Notes%20API
+  owner: group:default/guests
