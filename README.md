@@ -13,6 +13,7 @@ Repository: https://github.com/devsi-bruno/bruno-backstage-sample
 | `collections/no-manifest` | A folder with no manifest. The wizard should report that no yml file was found. |
 | `collections` | The parent folder. It also has no manifest, so it should show the same error. |
 | `catalog/bruno.yaml` | Catalog file. Paste its blob URL into `catalog.locations`. |
+| `git-search-breaks` | Same git-search fixtures as [git-search-break-samples](https://github.com/devsi-bruno/git-search-break-samples). Clone this repository from Bruno's Git page to see which collections the scan drops. |
 
 There is no `catalog-info.yaml` at the repository root. The Create Pull Request flow adds that file.
 
